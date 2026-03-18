@@ -1,0 +1,24 @@
+{
+  "title": "Demo de Vue I18n",
+  "hello": "¡Hola, {name}!",
+  "email": "Tu correo: {email}",
+  "goodbye": "¡Adiós!",
+  "stockUnits": "artículos en stock",
+  "termsLink": "Términos de Servicio",
+  "terms": "Al usar este sitio, aceptas nuestros {termsURL}.",
+
+  "plurals": {
+    "title": "Ejemplos de pluralización"
+  },
+  "car": "0 coches | 1 coche | {n} coches",
+  "person": "0 personas | 1 persona | {n} personas",
+  "apple": "0 manzanas | 1 manzana | {n} manzanas",
+
+  "date": {
+    "title": "Formato de fecha"
+  },
+
+  "number": {
+    "title": "Formato de número"
+  }
+}

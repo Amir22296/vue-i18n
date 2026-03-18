@@ -1,0 +1,24 @@
+{
+  "title": "Vue I18n Demo",
+  "hello": "Hello, {name}!",
+  "email": "Your email: {email}",
+  "goodbye": "Goodbye!",
+  "stockUnits": "items in stock",
+  "termsLink": "Terms of Service",
+  "terms": "By using this site, you agree to our {termsURL}.",
+
+  "plurals": {
+    "title": "Pluralization Examples"
+  },
+  "car": "0 cars | 1 car | {n} cars",
+  "person": "0 people | 1 person | {n} people",
+  "apple": "0 apples | 1 apple | {n} apples",
+
+  "date": {
+    "title": "Date Formatting"
+  },
+
+  "number": {
+    "title": "Number Formatting"
+  }
+}
